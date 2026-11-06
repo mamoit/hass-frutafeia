@@ -1,5 +1,18 @@
 # Frutafeia Home Assistant Integration
 
+> ## ⚠️ Status: Non-functional
+>
+> **This integration is currently non-functional.**
+>
+> The integration relied on a bug in the Frutafeia site that allowed the
+> CAPTCHA challenge to be bypassed. This issue has been **reported to and
+> corrected by the Frutafeia team**, so the workaround no longer works.
+>
+> The integration will remain non-functional unless a new workaround is found
+> or Frutafeia makes a public API available (the latter is unlikely).
+>
+> Keep an eye on [this issue](https://github.com/mamoit/hass-frutafeia/issues/1) for updates.
+
 A [Home Assistant](https://www.home-assistant.io/) custom integration that reads your
 [Frutafeia](https://frutafeia.pt) account and exposes it as sensors: account balance,
 waste avoided, member number, basket size, status, delegation, and the two
